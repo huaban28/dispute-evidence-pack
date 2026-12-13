@@ -1,0 +1,8 @@
+# Real dispute evidence contains customer data — never commit it.
+private/
+*.private.*
+evidence-real/
+*-real.csv
+exports/
+__pycache__/
+.DS_Store

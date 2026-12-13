@@ -1,0 +1,6 @@
+exhibit,type,description,date
+A,order_record,Checkout record with delivery method and refund policy,2026-11-02
+B,delivery_proof,License email delivery log,2026-11-02
+C,activation_record,License activation and first sign-in,2026-11-02
+D,usage_proof,Active use on 9 distinct days,2026-11-27
+E,communications,No pre-dispute contact; refund policy page,2026-12-10
