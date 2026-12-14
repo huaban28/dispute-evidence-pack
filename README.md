@@ -72,3 +72,8 @@ your own disputes, commercial or not.
 
 ---
 By Petalworks. Not affiliated with Stripe, Visa, or Mastercard.
+
+
+## Waitlist
+
+Want launch/update news? [Join the waitlist](https://petalworks.pages.dev/waitlist/?product=other&source=github-dispute-evidence-pack) — one welcome email, then only real news. No spam, unsubscribe anytime.
